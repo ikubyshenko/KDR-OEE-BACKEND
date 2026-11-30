@@ -1,4 +1,4 @@
-"""Схемы ответов API. Совпадают по смыслу с OeeResult и контрактом §6.6."""
+"""Схемы ответов API. Совпадают по смыслу с OeeResult"""
 from __future__ import annotations
 
 from pydantic import BaseModel, Field
