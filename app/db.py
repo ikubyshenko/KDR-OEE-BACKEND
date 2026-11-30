@@ -1,4 +1,4 @@
-"""Подключение к MongoDB Atlas через Motor (асинхронный драйвер)."""
+"""Подключение к MongoDB Atlas через Motor"""
 from __future__ import annotations
 
 import os
@@ -8,7 +8,8 @@ from pymongo.server_api import ServerApi
 
 # Строка подключения Atlas.
 # Лучше через переменную окружения: $env:MONGO_URL = "..."
-# Написана в мэйн Readme, но не в коде, чтобы не светить пароль в репозитории.
+# Написана в мэйн Readme, но не в коде, чтобы не светить пароль в env.
+# Хотя один фиг так и так видно его, иначе не знаю как передать
 MONGO_URL = os.getenv(
     "MONGO_URL",
     "mongodb+srv://kdr_app:<password>@cluster0.xxxxx.mongodb.net/"
