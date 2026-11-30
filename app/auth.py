@@ -1,4 +1,4 @@
-"""JWT-аутентификация и роли. Пользователи — в MongoDB Atlas."""
+"""JWT-аутентификация и роли. Пользователи в Монго"""
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
