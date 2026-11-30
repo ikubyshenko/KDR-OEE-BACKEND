@@ -58,9 +58,8 @@ def build_timeline(
 ) -> tuple[datetime, datetime, list[SimEvent]]:
     """
     Собрать хронологию событий смены:
-      * states.csv → RUN/STOP/BREAK/NO_SIGNAL как события state
-      * cycles.csv → каждый завершённый цикл как событие cycle
-
+    states.csv -> RUN/STOP/BREAK/NO_SIGNAL как события state
+    cycles.csv -> каждый завершённый цикл как событие cycle
     Возвращает (shift_start, shift_end, events), отсортированные по t_sim_s.
     """
     shifts = _read_csv(data_dir / "shifts.csv")
