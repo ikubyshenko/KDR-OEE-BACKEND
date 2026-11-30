@@ -102,7 +102,7 @@ $env:MONGO_URL = "mongodb+srv://kdr_app:kdradmin@kdr.ahbzxwg.mongodb.net/?retryW
 ```bash
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
-Всё это пишите в терминале в папке проекта "ml"
+Всё это пишите в терминале в папке проекта "KDR-OEE-BACKEND"
 ### 4. Запуск сервера
 
 Запустите приложение:
